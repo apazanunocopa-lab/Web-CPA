@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Padre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">CONTROL DE ACTIVIDADES</a>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="dashboard">
+      <h1>Panel del Padre</h1>
+      <p>Bienvenido, aquí puedes ver información de tus hijos y sus calificaciones.</p>
+
+      <!-- Ejemplo de tabla de notas -->
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Nombre del hijo</th>
+            <th>Materia</th>
+            <th>Nota</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Juan Pérez</td>
+            <td>Matemáticas</td>
+            <td>8.5</td>
+          </tr>
+          <tr>
+            <td>Juan Pérez</td>
+            <td>Lengua</td>
+            <td>9.0</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <button class="btn btn-primary" id="logout-btn">Cerrar sesión</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> MiCole</small>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

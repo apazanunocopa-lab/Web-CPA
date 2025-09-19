@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APP WEB CPA</title>
+  <meta name="description" content="Portal de MiCole. Elige si eres Padre o Maestro para iniciar sesión." />
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">CONTROL DE ACTIVIDADES DEL NIVEL INICIAL</a>
+    </div>
+  </header>
+
+  <main class="container main-content" id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">BIENVENIDO A LA WEB CPA</h1>
+      <p class="lead">Selecciona si eres <strong>Padre</strong> o <strong>Maestro</strong> para continuar.</p>
+
+      <div class="roles" role="group" aria-label="Seleccionar rol">
+
+        <a class="btn btn-primary" href="login.html?role=padre" role="button" aria-pressed="false">Padre</a>
+        <a class="btn btn-secondary" href="login.html?role=maestro" role="button" aria-pressed="false">Maestro</a>
+      </div>
+    </section>
+  </main>
+  
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> WebCPA</small>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

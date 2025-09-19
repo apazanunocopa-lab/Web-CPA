@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Maestro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">CONTROL DE ACTIVIDADES</a>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="dashboard">
+      <h1>Panel del Maestro</h1>
+      <p>Bienvenido, aquí puedes ver tus estudiantes y registrar notas.</p>
+
+      <!-- Ejemplo de tabla de estudiantes -->
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Nombre del estudiante</th>
+            <th>Materia</th>
+            <th>Nota</th>
+            <th>Acción</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Juan Pérez</td>
+            <td>Matemáticas</td>
+            <td>8.5</td>
+            <td><button class="btn btn-secondary">Editar</button></td>
+          </tr>
+          <tr>
+            <td>María Gómez</td>
+            <td>Lengua</td>
+            <td>9.2</td>
+            <td><button class="btn btn-secondary">Editar</button></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <button class="btn btn-primary" id="logout-btn">Cerrar sesión</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> MiCole</small>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
